@@ -1,0 +1,12 @@
+# Environment files may contain local credentials.
+.env
+.env.*
+!.env.example
+
+# Python-generated files.
+__pycache__/
+*.py[cod]
+
+# Local editor and agent runtime data.
+.vscode/
+.github/modernize/.runtime/

@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<syndication_feed generated_at="2026-12-10T18:00:00Z" platform="Cineverse Cloud">
+  <!-- Distribuidora 1: Apex Pictures (esquema estándar con technicalSpecs y castList) -->
+  <movie id="MOV-001" distributor="Apex Pictures" releaseYear="2024">
+    <title>Horizonte Cuántico</title>
+    <genres>
+      <genre>Sci-Fi</genre>
+      <genre>Thriller</genre>
+    </genres>
+    <director award="Oscar" country="MX">Alejandro Mendoza</director>
+    <criticRating source="CineScore">8.7</criticRating>
+    <castList>
+      <actor role="Protagonist">Sofía Navarro</actor>
+      <actor role="Antagonist">Mateo Ríos</actor>
+    </castList>
+    <technicalSpecs>
+      <resolution>4K-HDR</resolution>
+      <durationMinutes>138</durationMinutes>
+      <audioTracks>
+        <track lang="es-MX" format="Dolby Atmos" />
+        <track lang="en-US" format="Dolby Digital 5.1" />
+      </audioTracks>
+      <subtitles>es-MX, en-US, fr-FR</subtitles>
+    </technicalSpecs>
+  </movie>
+
+  <!-- Distribuidora 2: Lumina Studios (esquema heterogéneo: usa streamProfile y rating numérico directo) -->
+  <movie id="MOV-002" distributor="Lumina Studios" releaseYear="2023">
+    <title>Ecos de Nebulosa</title>
+    <genres>
+      <genre>Sci-Fi</genre>
+      <genre>Drama</genre>
+    </genres>
+    <director award="Hugo Award" country="CA">Clara Vance</director>
+    <criticRating source="Rotten Critics">8.2</criticRating>
+    <castList>
+      <actor role="Lead">Elena Rostova</actor>
+      <actor role="Supporting">Daniel Ortiz</actor>
+    </castList>
+    <streamProfile>
+      <resolution>4K-HDR</resolution>
+      <durationMinutes>124</durationMinutes>
+      <audioTracks>
+        <track lang="en-US" format="Dolby Atmos" />
+        <track lang="es-MX" format="AAC 5.1" />
+      </audioTracks>
+    </streamProfile>
+  </movie>
+
+  <!-- Distribuidora 3: Nova Indie (director sin premio, calificación <= 7.5, 1080p) -->
+  <movie id="MOV-003" distributor="Nova Indie" releaseYear="2021">
+    <title>Órbita Silenciosa</title>
+    <genres>
+      <genre>Sci-Fi</genre>
+      <genre>Mystery</genre>
+    </genres>
+    <director country="ES">Javier Soler</director>
+    <criticRating source="IndiePulse">6.9</criticRating>
+    <castList>
+      <actor role="Lead">Lucía Méndez</actor>
+    </castList>
+    <technicalSpecs>
+      <resolution>1080p</resolution>
+      <durationMinutes>105</durationMinutes>
+      <audioTracks>
+        <track lang="es-ES" format="Stereo" />
+        <track lang="en-US" format="Stereo" />
+      </audioTracks>
+    </technicalSpecs>
+  </movie>
+
+  <!-- Distribuidora 4: Solaris Films (género Drama/Crime con premio y calificación > 7.5) -->
+  <movie id="MOV-004" distributor="Solaris Films" releaseYear="2025">
+    <title>Código Carmesí</title>
+    <genres>
+      <genre>Crime</genre>
+      <genre>Drama</genre>
+    </genres>
+    <director award="Goya" country="AR">Martín Salgado</director>
+    <criticRating source="CineScore">7.9</criticRating>
+    <castList>
+      <actor role="Protagonist">Valentina Cruz</actor>
+      <actor role="Supporting">Tomás Herrera</actor>
+    </castList>
+    <technicalSpecs>
+      <resolution>4K-HDR</resolution>
+      <durationMinutes>119</durationMinutes>
+      <audioTracks>
+        <track lang="es-AR" format="DTS-HD" />
+        <track lang="en-US" format="AAC 5.1" />
+      </audioTracks>
+      <hdrStandard>Dolby Vision</hdrStandard>
+    </technicalSpecs>
+  </movie>
+
+  <!-- Distribuidora 5: Horizon Media (Documental / Historia, calificación <= 7.5) -->
+  <movie id="MOV-005" distributor="Horizon Media" releaseYear="2020">
+    <title>Crónicas del Pacífico</title>
+    <genres>
+      <genre>Documentary</genre>
+      <genre>History</genre>
+    </genres>
+    <director country="CL">Andrea Paredes</director>
+    <criticRating source="DocuReview">7.3</criticRating>
+    <castList>
+      <actor role="Narrator">Gabriel Torres</actor>
+    </castList>
+    <streamProfile>
+      <resolution>1080p</resolution>
+      <durationMinutes>92</durationMinutes>
+      <audioTracks>
+        <track lang="es-MX" format="Stereo" />
+      </audioTracks>
+    </streamProfile>
+  </movie>
+
+  <!-- Distribuidora 6: Vanguard Distribution (película nueva lista para ingesta End-to-End del Módulo 5) -->
+  <movie id="MOV-011" distributor="Vanguard Distribution" releaseYear="2026">
+    <title>Singularidad Cero</title>
+    <genres>
+      <genre>Sci-Fi</genre>
+      <genre>Action</genre>
+    </genres>
+    <director award="Saturn Award" country="MX">Renata Domínguez</director>
+    <criticRating source="CineScore">8.9</criticRating>
+    <castList>
+      <actor role="Protagonist">Diego Morales</actor>
+      <actor role="Supporting">Camila Vega</actor>
+    </castList>
+    <technicalSpecs>
+      <resolution>4K-HDR</resolution>
+      <durationMinutes>142</durationMinutes>
+      <audioTracks>
+        <track lang="es-MX" format="Dolby Atmos" />
+        <track lang="en-US" format="Dolby Atmos" />
+      </audioTracks>
+      <subtitles>es-MX, en-US</subtitles>
+    </technicalSpecs>
+  </movie>
+</syndication_feed>
